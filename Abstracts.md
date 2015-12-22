@@ -1,8 +1,11 @@
 ## **Keynote**
-- Chris Wysopal (@weldpond)
+- [Chris Wysopal](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#chris-wysopal) (@weldpond)
 
 ## **Visionary Keynote**
-- Dino A. Dai Zovi (@dinodaizovi)
+- [Dino A. Dai Zovi](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dino-dai-zovi) (@dinodaizovi)
+
+## **Entrepreneur Hour**
+- [Elad Yoran](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#elad-yoran)
 
 ## **99 Problems but a Microkernel ain't one!**
 - Alex Plaskett
@@ -33,7 +36,7 @@ An old infosec truism notes that companies are divided into those who have been 
 This talk delves into the idea of defending smarter, not harder; the  techniques we need to apply to develop intelligent and automated defenses; the necessity of scaling your team beyond a reactive stance.
 
 ## **Docker Containers for Malware Analysis**
-- Lenny Zeltser (@lennyzeltser)
+- [Lenny Zeltser](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#lenny-zeltser) (@lennyzeltser)
 
 There are wonderful malware analysis applications out there that run well on Linux; however, installing and configuring them could be quite challenging. A relatively new approach using such tools involves running them as application containers. This session will discuss how you can use malware analysis tools that are already distributed as Docker images as part of the REMnux project. These tools include Thug, Viper, JSDetox, and others. It will also offer tips for packaging your favorite apps in a similar manner.
 
@@ -55,12 +58,12 @@ Machine learning (ML) techniques used in network intrusion detection are suscept
 This research is about mobile implants used in APT attacks. I will go through implants used ITW to spy on targets using iOS, Android, Windows Mobile and Android. I'll present current APT-threat actors mobile capabilities based on the code analysis/reversing I did. All samples are not PoC but real in-the-wild samples. 
 
 ## **No Silver Bullet. Multi contextual threat detection via Machine Learning**
-- Rod Soto (@rodsoto) & Joseph Zadeh (@JosephZadeh)
+- [Rod Soto](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#rod-soto) (@rodsoto) & Joseph Zadeh (@JosephZadeh)
 
 Current threat detection technologies lack the ability to present an accurate and complete picture of how threats are executed and fail to put together the multi contextual relationship of exploit chain indicators. A combination of behavioral and machine learning technologies can provide a more effective and complete assessment and prevention of threats in organizations relying on dispersed, static single indicator technologies. This approach also makes use of current static and single threat indicator technologies using Big Data computational models.
 
 ## **The Insecurity Of Things**
-- Stephen A. Ridley (@s7ephen)
+- [Stephen A. Ridley](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#stephen-a-ridley) (@s7ephen)
 
 There is a latent distrust of the growing "Internet Of Things" market. The data collected by them is becoming more personal all while proliferation of internet connected devices is continuing without regard to privacy or security. Recent news stories have consumers concerned not only with privacy but also surveillance and data handling. The enterprise, medtech, industrial control, and other verticals have plenty to worry about also. To compound the problem, "IoT" and internet connected consumer devices are each made from custom hardware and software. This lack of homogeneity in design makes traditional software­ based security (like "anti­virus") virtually impossible. Since the traditional solutions aren't applicable to these new ubiquitous devices, new techniques and technologies are needed. We'll talk about how we've been approaching the problem with a new platform called "Senrio" (http://senr.io)
 
