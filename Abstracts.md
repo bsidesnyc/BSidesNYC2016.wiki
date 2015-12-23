@@ -53,7 +53,7 @@ We know about web vulnerabilities. We know web sites have them. In this talk, we
 Machine learning (ML) techniques used in network intrusion detection are susceptible to adversarial 'model poisoning'. We demonstrate this attack & analyze some proposals for how to circumvent it, then consider specific use cases of  ML and anomaly detection in a security context. We analyze how ML can be used in security and why it is not as straightforward as once thought.
 
 ## **Mobile implants in the age of cyber-espionage**
-- Dmitry Bestuzhev (@dimitribest)
+- [Dmitry Bestuzhev](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dmitry-bestuzhev) (@dimitribest)
 
 This research is about mobile implants used in APT attacks. I will go through implants used ITW to spy on targets using iOS, Android, Windows Mobile and Android. I'll present current APT-threat actors mobile capabilities based on the code analysis/reversing I did. All samples are not PoC but real in-the-wild samples. 
 
