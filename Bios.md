@@ -4,6 +4,13 @@ Chris Wysopal, Co-founder and Chief Technology Officer of Veracode, is responsib
 ## **Dino Dai Zovi**
 Dino Dai Zovi is the Mobile Security Lead at Square. He has been working in information security for over 15 years with experience in red teaming, penetration testing, software security, information security management, and cybersecurity R&D. Dino is also a regular speaker at information security conferences having presented his independent research on memory corruption exploitation techniques, 802.11 wireless client attacks, and Intel VT-x virtualization rootkits at conferences around the world including DEFCON, BlackHat, and CanSecWest. He is a co-author of the books “The iOS Hacker’s Handbook” (Wiley, 2012), “The Mac Hacker’s Handbook” (Wiley, 2009) and “The Art of Software Security Testing” (Addison-Wesley, 2006). In 2008, eWEEK named him one of the 15 Most Influential People in Security. He is best known in the information security and Mac communities for winning the first PWN2OWN contest at CanSecWest 2007.
 
+## **Dmitry Bestuzhev**
+Dmitry Bestuzhev serves as Head of Kaspersky Lab’s Global Research and Analysis Team for Latin America, where he oversees the anti-malware development and investigations of the company’s experts in the region. Dmitry joined Kaspersky Lab in 2007 as a Malware Analyst and was responsible for monitoring the local threat landscape and providing preliminary analyses before going on to become Senior Regional Researcher for the Latin American region in 2008. In 2010, he was appointed to his current role.
+
+In addition to supervising the work of the network of experts in Latin America, Dmitry’s current role also includes producing reports and forecasts for the region and is frequently sought out by international media and organizations for his expert commentary on IT security. Dmitry’s wide field of expertise covers everything from online fraud, through the use of social networking sites by cybercriminals, to corporate security and cyberwar and cyber espionage.  Additionally, Dmitry participates in various educational initiatives throughout Latin America.
+
+Dmitry has more than 15 years of experience in IT security across a wide variety of roles and is fluent in English, Spanish and Russian.
+
 ## **Elad Yoran**
 Elad Yoran serves as CEO of Security Growth Partners (SGP) and Executive Chairman of KoolSpan. Elad’s nearly 20 years in the cyber security industry spans experience as an executive, investor, investment banker and a several-time successful entrepreneur. He works with leading cyber security companies and drives them to rapid growth. Elad serves as Executive Chairman of KoolSpan, and a Director at Infinidat, Red Owl Analytics and Mischel Kwon Associates.
 
@@ -15,7 +22,7 @@ Lenny Zeltser is a seasoned business and tech leader with extensive experience i
 Lenny’s expertise is strongest at the intersection of business, technology, and information security and includes incident response, cloud services, and product management. He frequently speaks at conferences, writes articles, and has co-authored books on network security and malicious software. Lenny has an MBA degree from MIT Sloan, a Computer Science degree from the University of Pennsylvania and has earned the prestigious GIAC Security Expert designation from SANS Institute.
 
 ## **Rod Soto**
-Rod Soto has over 15 years of experience in information technology and security. Currently working as a Security Researcher at Splunk User Behavioral Analytics. He has spoken at ISSA, ISC2, OWASP, DEFCON, Hackmiami, Bsides and also been featured in Rolling Stone Magazine, Pentest Magazine, Univision and CNN. Rod Soto was the winner of the 2012 BlackHat Las vegas CTF competition and it the founder and lead developer of the Kommand && KonTroll competitive hacking Tournament series. 
+Rod Soto has over 15 years of experience in information technology and security. Currently working as a Security Researcher at Splunk User Behavioral Analytics. He has spoken at ISSA, ISC2, OWASP, DEFCON, Hackmiami, Bsides and also been featured in Rolling Stone Magazine, Pentest Magazine, Univision and CNN. Rod Soto was the winner of the 2012 BlackHat Las vegas CTF competition and is the founder and lead developer of the Kommand && KonTroll competitive hacking Tournament series. 
 
 ## **Stephen A. Ridley**
 Stephen A. Ridley is principal researcher at Xipiter. Stephen has more than 10 years of experience insoftware development,
