@@ -48,7 +48,7 @@ Attend this session to start learning about Docker containers, so you can not on
 We know about web vulnerabilities. We know web sites have them. In this talk, we see them all together, maybe including some that you weren't thinking of or aware of. Let's see how a hacker sees your web site and all those vectors for attack.
 
 ## **Making & Breaking Machine Learning Anomaly Detectors in Real Life**
-- Clarence Chio (@cchio)
+- [Clarence Chio](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#clarence-chio) (@cchio)
 
 Machine learning (ML) techniques used in network intrusion detection are susceptible to adversarial 'model poisoning'. We demonstrate this attack & analyze some proposals for how to circumvent it, then consider specific use cases of  ML and anomaly detection in a security context. We analyze how ML can be used in security and why it is not as straightforward as once thought.
 
