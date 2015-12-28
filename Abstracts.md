@@ -13,7 +13,7 @@
 Cars, Safety Critical Systems and consumer devices (phones) all run QNX, however, very little security research has been performed in this area. This talk will provide an overview of QNX security architecture with Blackberry 10 used as the primary target. It will discuss research on a locked down highly secured embedded OS, the OS attack surface and methods of identifying vulnerabilities from both a reverse engineering perspective and automated fuzzing approach. This talk will also highlight some of the novel QNX weaknesses identified with this research and the challenges faced with exploit development on the platform. 
 
 ## **An Adversarial View of SaaS Malware Sandboxes**
-- Jason Trost (@jason_trost)
+- [Jason Trost](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#jason-trost) (@jason_trost) & [Aaron Shelmire](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#aaron-shelmire) (@AShelmire)
 
 Anyone attending this conference knows the usefulness of running malware in a sandbox to perform triage, speed security analysts' workflow, extract indicators of compromise (IOCs), and to gather useful information for detection and mitigation. When analysts do this, what are the OPSEC concerns regarding tipping the adversary off? Which sandbox providers are better than others in this regard? In this talk we will present some research on taking an adversarial view of the free and widely used SaaS malware sandboxes. When an adversary's malware is detonated in a sandbox, what network artifacts can they see? Can they determine which sandbox provider based on the network? How do malware and related IOCs submitted to these sandboxes propagate to security companies and ultimately threat intelligence feeds? In this talk, we will answer all these questions and more.
 
@@ -58,7 +58,7 @@ Machine learning (ML) techniques used in network intrusion detection are suscept
 This research is about mobile implants used in APT attacks. I will go through implants used ITW to spy on targets using iOS, Android, Windows Mobile and Android. I'll present current APT-threat actors mobile capabilities based on the code analysis/reversing I did. All samples are not PoC but real in-the-wild samples. 
 
 ## **No Silver Bullet. Multi contextual threat detection via Machine Learning**
-- [Rod Soto](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#rod-soto) (@rodsoto) & Joseph Zadeh (@JosephZadeh)
+- [Rod Soto](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#rod-soto) (@rodsoto) & [Joseph Zadeh](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#joseph-zadeh) (@JosephZadeh)
 
 Current threat detection technologies lack the ability to present an accurate and complete picture of how threats are executed and fail to put together the multi contextual relationship of exploit chain indicators. A combination of behavioral and machine learning technologies can provide a more effective and complete assessment and prevention of threats in organizations relying on dispersed, static single indicator technologies. This approach also makes use of current static and single threat indicator technologies using Big Data computational models.
 
