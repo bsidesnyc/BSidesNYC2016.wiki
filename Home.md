@@ -1,1 +1,1 @@
-Welcome to the BSidesNYC2016 wiki!
+<img src="https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Materials/BSidesNYC_logo_2016.jpg" width="700" height="300">
