@@ -1,4 +1,4 @@
-Slot          | Track 1 (L.63) | Track 2 (L.74)  | Track 3 (L.61)
+Slot          | Track 1 (L.63) | Track 2 (L.76)  | Track 3 (L.61)
 --------------| ----- | ----- | -----
 08:00 - 08:50 | Registration/Coffee | - | -
 08:50 - 09:00 | Opening Remarks <br /> Dr. Lovely's Intro on [D4CS] (http://jjcweb.jjay.cuny.edu/d4cs/) | - | -
