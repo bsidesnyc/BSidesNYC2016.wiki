@@ -6,6 +6,7 @@
 
 ## **Entrepreneur Hour**
 - [Elad Yoran](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#elad-yoran)
+- [Dr. Ang Cui](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dr-ang-cui)
 
 ## **99 Problems but a Microkernel ain't one!**
 - Alex Plaskett
