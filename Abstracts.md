@@ -6,6 +6,7 @@
 
 ## **Entrepreneur Hour**
 - [Elad Yoran](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#elad-yoran)
+- [Stephen A. Ridley](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#stephen-a-ridley)
 - [Dr. Ang Cui](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dr-ang-cui)
 - [Vera Sell](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#vera-sell)
 
