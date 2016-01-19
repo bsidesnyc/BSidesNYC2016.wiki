@@ -1,5 +1,6 @@
 ## **Keynote**
 - [Chris Wysopal](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#chris-wysopal) (@weldpond)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Chris%20Wysopal%20-%20Keynote.pdf)
 
 ## **Visionary Keynote**
 - [Dino A. Dai Zovi](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dino-dai-zovi) (@dinodaizovi)
@@ -17,11 +18,13 @@ Cars, Safety Critical Systems and consumer devices (phones) all run QNX, however
 
 ## **An Adversarial View of SaaS Malware Sandboxes**
 - [Jason Trost](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#jason-trost) (@jason_trost) & [Aaron Shelmire](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#aaron-shelmire) (@AShelmire)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Jason%20Trost%20%26%20Aaron%20Shelmire%20-%20An%20Adversarial%20View%20of%20SaaS%20Sandboxes.pdf)
 
 Anyone attending this conference knows the usefulness of running malware in a sandbox to perform triage, speed security analysts' workflow, extract indicators of compromise (IOCs), and to gather useful information for detection and mitigation. When analysts do this, what are the OPSEC concerns regarding tipping the adversary off? Which sandbox providers are better than others in this regard? In this talk we will present some research on taking an adversarial view of the free and widely used SaaS malware sandboxes. When an adversary's malware is detonated in a sandbox, what network artifacts can they see? Can they determine which sandbox provider based on the network? How do malware and related IOCs submitted to these sandboxes propagate to security companies and ultimately threat intelligence feeds? In this talk, we will answer all these questions and more.
 
 ## **Beyond IDS: Practical Network Hunting**
 - Josh Liburdi (@jshlbrd)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Josh%20Liburdi%20-%20Beyond%20IDS.%20Practical%20Network%20Hunting.pdf)
 
 Aimed at incident response and threat detection attendees, this talk highlights practical hunting techniques for identifying adversaries in network-based data. The talk will review general hunting techniques that can be applied to any dataset, discuss tools that make network-based hunting possible, and dive deep into practical ways to hunt adversaries in network-based data. Open source code for the Bro network security monitor tool will be released on the day of the talk to support some of the hunting techniques that will be discussed.
 
@@ -33,6 +36,7 @@ screwdriver. Inside we found CDNs, DGAs, phone-home services, VPN tunnels, some 
 
 ## **Defense at Scale**
 - Jan Schaumann (@jschauma)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Jan%20Schaumann%20-%20Defense%20at%20Scale.pdf)
 
 An old infosec truism notes that companies are divided into those who have been hacked and those who don't know they've been hacked.  As the industry evolves, systems grow more and more complex, simultaneously increasing the attack surface manifold.  What's worse, the Internet of (Insecure) Things combines brand new attack vectors with decades old bugs.  How can we keep up? 
 
@@ -40,6 +44,7 @@ This talk delves into the idea of defending smarter, not harder; the  techniques
 
 ## **Docker Containers for Malware Analysis**
 - [Lenny Zeltser](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#lenny-zeltser) (@lennyzeltser)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Lenny%20Zeltser%20-%20Docker%20Containers%20for%20Malware%20Analysis.pdf)
 
 There are wonderful malware analysis applications out there that run well on Linux; however, installing and configuring them could be quite challenging. A relatively new approach using such tools involves running them as application containers. This session will discuss how you can use malware analysis tools that are already distributed as Docker images as part of the REMnux project. These tools include Thug, Viper, JSDetox, and others. It will also offer tips for packaging your favorite apps in a similar manner.
 
