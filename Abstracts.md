@@ -52,6 +52,7 @@ Attend this session to start learning about Docker containers, so you can not on
 
 ## **How Hackers View Your Web Site**
 - Patrick Laverty (@plaverty9)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Patrick%20Laverty%20-%20How%20A%20Hacker%20Sees%20Your%20Site.pdf)
 
 We know about web vulnerabilities. We know web sites have them. In this talk, we see them all together, maybe including some that you weren't thinking of or aware of. Let's see how a hacker sees your web site and all those vectors for attack.
 
@@ -91,5 +92,6 @@ The continuing evolution of ransomware is a constant threat to businesses of all
 
 ## **Warranty Void If Label Removed - Attacking MPLS Networks**
 - G. Geshev (@munmap)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/G.%20Geshev%20-%20Warranty%20Void%20If%20Label%20Removed.pdf)
 
 This talk will be a walk-through of research findings from assessing multiple MPLS implementations and the various key weaknesses that were found to affect a number of leading vendors. General MPLS and MPLS related terms and concepts will be briefly introduced to the audience, followed by an overview of a typical service provider network, classic topologies and basic traffic engineering strategies. It should be noted that none of the examples and demonstrations require access to the MPLS backbone.​ This talk will be concluded with both general and, where applicable, vendor specific best practices and recommendations on reducing the attack surface of an MPLS network.
