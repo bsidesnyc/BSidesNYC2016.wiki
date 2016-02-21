@@ -4,6 +4,7 @@
 
 ## **Visionary Keynote**
 - [Dino A. Dai Zovi](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#dino-dai-zovi) (@dinodaizovi)
+- [slides](https://github.com/bsidesnyc/BSidesNYC2016/blob/master/Presentations/Dino.Dai.Zovi.-.Visionary.Keynote.pdf)
 
 ## **Entrepreneur Hour**
 - [Elad Yoran](https://github.com/bsidesnyc/BSidesNYC2016/wiki/Bios#elad-yoran)
